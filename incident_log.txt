@@ -1,0 +1,7 @@
+
+--- 2026-04-26 22:07:27 ---
+Role: Hotel Staff
+Description: Smoke and possible fire detected in the hotel area.
+
+2026-04-26 22:09 | Pincode: 711202 | Role: Hotel Staff | Smoke and fire visible in the area.
+2026-04-26 22:13 | Pincode: 234566 | Role: Hotel Staff | Guest is unconscious and not breathing normally.
